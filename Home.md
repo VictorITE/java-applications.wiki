@@ -78,4 +78,5 @@ _MatrixTest.java, MatrixNumberInput.java, valuesformatrix.txt_
 * Class MatrixTest tests the use of class MatrixNumberInput
 
 * Other files: valuesformatrix.txt
+
 ***
