@@ -4,11 +4,12 @@ The documentation contains user guides and respective information for the upload
 
 
 ## **Contents:**
-1. Calculator.java
+1. Calculator
 
 
 
-### 1. Calculator.java
+### 1. Calculator
+_Calculator.java_
 
 Implementation of a calculator, that performs following operations: adding, subtracting, multiplying and dividing for integer numbers and real numbers.
 > The uploaded file has to be imported in a project and run as a Java Applet
