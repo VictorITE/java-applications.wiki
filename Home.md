@@ -6,7 +6,11 @@ The documentation contains user guides and respective information for the upload
 ## **Contents:**
 1. Calculator
 
+2. IOApplications
 
+   2.1. File reading/writing
+
+   2.2. Array file processing
 
 ### 1. Calculator
 _Calculator.java_
@@ -38,3 +42,40 @@ Notes:
 -The result of the computation is not able to be used for further operations. If after result output, the user inputs new operation, a java.lang.NumberFormatException is thrown, but the running applet will not terminate. The number, that is first input after the last result is read as first operand of a new arithmetic operation.
 
 -If division by zero is made, java.lang.ArithmeticException will be thrown with a message on console output: "Divisor cannot be zero". It is recommended to restart the application after that.
+
+### 2. IOApplications
+
+2.1. File reading/writing
+
+***
+
+_FileIOStream.java, Test.java, NumberReader.java, test1.txt_
+
+(The files located in folder IOApplications)
+
+* Class FileIOStream can generate a new .txt file and write the text in it. After that, the the file is read and its respective content is printed on the console.
+
+* The Class Test can read from a given file (test1.txt) and print its content. The methods print lines in two ways: 
+
+  * the first method readlines() can print out all lines; 
+
+  * the second method readlines50() prints out lines, that have a length no greater than 50 units;
+
+* Class NumberReader reads all the integers in a given file and computes their respective sum.
+
+* Other files: test1.txt
+
+***
+
+2.2. Array file proccesing
+
+_MatrixTest.java, MatrixNumberInput.java, valuesformatrix.txt_
+
+(The files located in IOApplications, in matrixInput)
+
+* Class MatrixNumberInput reads the double values from a given respective file (valuesformatrix.txt) and sets the elements of a two dimensional array with them. If the numbers are not enough for all elements, the rest of the array elements are assigned a default value 1.0. The method used is static.
+
+* Class MatrixTest tests the use of class MatrixNumberInput
+
+* Other files: valuesformatrix.txt
+***
