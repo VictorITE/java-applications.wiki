@@ -49,7 +49,7 @@ Notes:
 
 ***
 
-_FileIOStream.java, Test.java, NumberReader.java, test1.txt_
+_FileIOStream.java, Test.java, NumberReader.java, MiddleValue.java, test1.txt_
 
 (The files located in folder IOApplications)
 
@@ -62,6 +62,8 @@ _FileIOStream.java, Test.java, NumberReader.java, test1.txt_
   * the second method readlines50() prints out lines, that have a length no greater than 50 units;
 
 * Class NumberReader reads all the integers in a given file and computes their respective sum.
+
+* Class MiddleValue reads information from a file and computes the middle value of all the integer numbers contained. If there are different typees (float, double), respective message is printed out.
 
 * Other files: test1.txt
 
