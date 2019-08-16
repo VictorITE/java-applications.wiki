@@ -12,6 +12,8 @@ The documentation contains user guides and respective information for the upload
 
    2.2. Array file processing
 
+3. Computations
+
 ### 1. Calculator
 _Calculator.java_
 
@@ -19,7 +21,7 @@ Implementation of a calculator, that performs following operations: adding, subt
 > The uploaded file has to be imported in a project and run as a Java Applet
 
 User guide:
-1. After running the file, an applet window will be opened.
+1.) After running the file, an applet window will be opened.
 2. Order of workflow:
    
    2.1. Input a desired number (for inputting real numbers, press the decimal point button "." and proceed with the input 
@@ -82,3 +84,19 @@ _MatrixTest.java, MatrixNumberInput.java, valuesformatrix.txt_
 * Other files: valuesformatrix.txt
 
 ***
+
+### 3. Computations
+
+* Class ConvertDegrees: it converts input degrees in Celsius as a sequence of numbers in a single line to degrees in Fahrenheit and prints out the result values and after that prints out the original input values (respectively a single value per line)
+
+* Class FuelConsumption: it converts input fuel consumption (miles per gallon) to consumption in litres per kilometer (Note: result is consumption in litres per 100 km)
+
+* Class SumComputation: calculates the order of numbers from 1 to N, where N is an integer, the order is 
+
+                                             n!/(x^n), where x is an integer
+
+* Class SumDigits: it calculates the sum of all the digits in a 4-digit number
+
+* Class SumPositive: it calculates thesum of an input amount n of numbers. The forumla used:
+
+                                            S=n*(n+1)/2,  where n is an integer, S is the sum as double value
